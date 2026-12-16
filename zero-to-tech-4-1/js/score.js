@@ -1,4 +1,4 @@
-(function () {
+export function initScoreAnim() {
   var btn = document.querySelector(".primary-button");
   var scoreEl = document.querySelector("[data-score]");
   if (!btn || !scoreEl) return;
@@ -16,4 +16,4 @@
       if (frame >= frames) clearInterval(interval);
     }, 50);
   });
-})();
+}
